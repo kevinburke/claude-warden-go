@@ -1,0 +1,4 @@
+/warden-hook
+/dist/
+*.test
+*.out
